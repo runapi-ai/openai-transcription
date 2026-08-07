@@ -1,0 +1,10 @@
+{
+  "name": "openai-transcription",
+  "version": "0.1.0",
+  "description": "RunAPI OpenAI Transcription skill for audio transcription workflows",
+  "skills": [
+    {
+      "path": "skills/openai-transcription/SKILL.md"
+    }
+  ]
+}
