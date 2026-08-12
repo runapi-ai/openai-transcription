@@ -1,6 +1,6 @@
 {
   "name": "openai-transcription",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "RunAPI OpenAI Transcription skill for audio transcription workflows",
   "skills": [
     {
